@@ -14,18 +14,18 @@ int main(void)
     printf("Give second number: ");
     scanf("%d", p2);
 
-    while (*p2 > *p1)
+    while (*p2 >= *p1)
     {
-        printf("Wrong! Give a smaller number: ");
+        printf("Give a smaller number: ");
         scanf("%d", p2);
     }
 
     printf("Give third number: ");
     scanf("%d", p3);
 
-    while (*p3 > *p2)
+    while (*p3 >= *p2)
     {
-        printf("Wrong! Give a smaller number: ");
+        printf("Give a smaller number: ");
         scanf("%d", p3);
     }
 
