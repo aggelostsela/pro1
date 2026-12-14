@@ -17,39 +17,39 @@ int askst(){
     scanf("%d",&star);
     return star;
 }
-void printsta (int star){
+void stars (int star){
     int i;
     for(i=0;i<star;i++){
         printf("* ");
     }
 }
-double sume (double x,double y,double z){
+double sum (double x,double y,double z){
     return x+y+z;
 }
 
 double asksu(){
     double x,y,z;
     printsu();
-
     scanf("%lf %lf %lf",&x,&y,&z);
-    return sume(x,y,z);
+    return sum(x,y,z);
 }
 
 void print(double sum,int star){
-    printsta(star);
+    stars(star);
     n();
     printf("%0.2f",sum);
     n();
-    printsta(star);
+    stars(star);
 }
 
 
 int main (){
     double sum;
-    int stars;
+    int star;
     sum = asksu();
-    stars = askst();
-    print(sum,stars);
+    star = askst();
+    print(sum,star);
+    return 0;
 }
 
 
