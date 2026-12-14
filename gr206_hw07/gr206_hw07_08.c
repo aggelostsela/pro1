@@ -17,8 +17,11 @@ int askst(){
     scanf("%d",&star);
     return star;
 }
-void printsta (){
-    printf("* * * * * * * * * * ");
+void printsta (int star){
+    int i;
+    for(i=0;i<star;i++){
+        printf("* ");
+    }
 }
 double sume (double x,double y,double z){
     return x+y+z;
@@ -32,12 +35,12 @@ double asksu(){
     return sume(x,y,z);
 }
 
-void print(double sum){
-    printsta();
+void print(double sum,int star){
+    printsta(star);
     n();
     printf("%0.2f",sum);
     n();
-    printsta();
+    printsta(star);
 }
 
 
@@ -46,7 +49,7 @@ int main (){
     int stars;
     sum = asksu();
     stars = askst();
-    print(sum);
+    print(sum,stars);
 }
 
 
