@@ -12,6 +12,12 @@ int main()
 
     printf("Give two integers : ");
     scanf("%d %d", &lima, &limb);
+    if(lima >= limb){
+        do{
+            printf("%d need to be smaller than %d \n",lima,limb);
+            scanf("%d",&lima);
+        }while(lima >=limb);
+    }
 
     for (i = lima; i <= limb; i++)
     {
